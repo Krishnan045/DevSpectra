@@ -53,7 +53,7 @@ out/
 dist/
 
 # Application Specific
-devspectra-complete/frontend/node_modules/
-devspectra-complete/backend/node_modules/
-devspectra-complete/frontend/.env
-devspectra-complete/backend/.env
+frontend/node_modules/
+backend/node_modules/
+frontend/.env
+backend/.env
