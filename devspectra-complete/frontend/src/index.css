@@ -1,0 +1,37 @@
+/* ── Base Reset ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --violet:  #7C3AED;
+  --purple:  #9333EA;
+  --indigo:  #6366F1;
+  --pink:    #EC4899;
+  --bg-dark: #faf8ff;
+  --bg-mid:  #f3eeff;
+  --text:    #1e1340;
+  --muted:   rgba(30,19,64,0.55);
+  --card:    rgba(124,58,237,0.06);
+  --border:  rgba(124,58,237,0.15);
+  --glow:    rgba(124,58,237,0.25);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: linear-gradient(160deg, #faf8ff 0%, #f5f0ff 60%, #f0ebff 100%);
+  color: var(--text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,h2,h3,h4 { font-family: 'Syne', sans-serif; color: #1e1340; }
+
+::selection { background: var(--violet); color: #fff; }
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #f3eeff; }
+::-webkit-scrollbar-thumb { background: var(--violet); border-radius: 3px; }
+
+img { max-width: 100%; display: block; }
+button { font-family: 'DM Sans', sans-serif; }

@@ -1,0 +1,25 @@
+/* InnerPage.css – Light background for all inner pages */
+.inner-page {
+  min-height: 100vh;
+  background: linear-gradient(160deg,#f9f7ff 0%,#f3eeff 60%,#ede6ff 100%);
+  color: #1e1340; position: relative;
+}
+.inner-page::before {
+  content: ''; position: fixed; inset: 0;
+  background: radial-gradient(ellipse 70% 40% at 50% 0%, rgba(124,58,237,0.07) 0%, transparent 70%);
+  pointer-events: none; z-index: 0;
+}
+.inner-page > * { position: relative; z-index: 1; }
+.inner-page section { background: transparent !important; }
+.inner-page h1,.inner-page h2,.inner-page h3,.inner-page h4 { color:#1e1340; }
+.inner-page .section-tag { color:#7c3aed; }
+.inner-page .service-card {
+  background: rgba(255,255,255,0.9) !important;
+  border: 1px solid rgba(124,58,237,0.12) !important;
+  box-shadow: 0 4px 20px rgba(124,58,237,.06);
+  color: #1e1340;
+}
+.inner-page .service-card p { color: #6b7280 !important; }
+.inner-page .faq-item { background: rgba(255,255,255,0.9) !important; border: 1px solid rgba(124,58,237,0.12) !important; }
+.inner-page .faq-q { color: #1e1340 !important; }
+.inner-page .faq-a { color: #6b7280 !important; }
